@@ -107,6 +107,6 @@ An independent demonstration project exploring a unified customer support platfo
 
 ## Connect
 
-- **LinkedIn:** [Your LinkedIn Profile]
-- **Email:** [Your Professional Email]
+- **LinkedIn:** https://www.linkedin.com/in/rohit-keerthan-r/
+- **Email:** rohitkeerthanr28@gmail.com
 - **Portfolio Website:** [Your Notion Portfolio — coming soon]
