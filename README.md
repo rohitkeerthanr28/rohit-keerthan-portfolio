@@ -3,13 +3,15 @@ A portfolio showcasing the intersection of business analysis and technical commu
 
 # Rohit Keerthan R
 
-### Technical Writer | Product Documentation & Business Analysis
+### Technical Writer | Product Documentation | Business Analysis
 
-I bring together technical understanding, analytical thinking, and structured communication to simplify complex software products, technical concepts, and business processes.
+I am a Technical Writer with 2+ years of experience in software product documentation, specialising in transforming complex product functionality, technical workflows, and API concepts into clear, structured, and user-focused documentation.
 
-With 2+ years of experience in Technical Writing, I have worked on product documentation, user guides, installation and configuration guides, troubleshooting documentation, REST API documentation, and release notes for enterprise software solutions.
+My experience includes working with cross-functional teams to understand software features, document product workflows, develop user guides, and maintain technical content throughout product releases.
 
-I am expanding my expertise in Business Analysis, focusing on understanding business needs, analysing requirements, mapping workflows, and translating business expectations into structured solutions.
+Alongside my professional experience, I am developing my Business Analysis capabilities through independent projects focused on requirements analysis, process modelling, user stories, acceptance criteria, and software documentation.
+
+**My professional focus:** Connecting technical understanding, business analysis, and effective communication to support the development and delivery of software products.
 
 ---
 
