@@ -42,6 +42,12 @@ For a detailed overview of my professional experience and responsibilities, [vie
 - As-Is and To-Be Analysis
 - User Acceptance Testing (UAT)
 
+## Skills & Tools
+
+Explore my technical writing, business analysis, technical knowledge, and software tools.
+
+[View Skills & Tools](skills-and-tools/README.md)
+
 ## Methodologies & Practices
 
 - Software Development Life Cycle (SDLC)
