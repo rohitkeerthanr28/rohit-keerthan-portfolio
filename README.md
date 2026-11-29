@@ -13,6 +13,12 @@ Alongside my professional experience, I am developing my Business Analysis capab
 
 **My professional focus:** Connecting technical understanding, business analysis, and effective communication to support the development and delivery of software products.
 
+## Connect With Me
+
+- **LinkedIn:** [Rohit Keerthan](https://www.linkedin.com/in/rohit-keerthan-r/)
+- **GitHub:** [View My Portfolio](https://github.com/rohitkeerthanr28/rohit-keerthan-portfolio)
+- **Email:** [rohitkeerthanr28@gmail.com](mailto:rohitkeerthanr28@gmail.com)
+- **Mobile:** +91 78269 52104
 ---
 
 ## Professional Experience
