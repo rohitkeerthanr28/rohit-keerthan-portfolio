@@ -116,4 +116,5 @@ An independent demonstration project exploring a unified customer support platfo
 
 - **LinkedIn:** https://www.linkedin.com/in/rohit-keerthan-r/
 - **Email:** rohitkeerthanr28@gmail.com
+- **GitHub:** View my GitHub repositories: https://github.com/rohitkeerthanr28/rohit-keerthan-portfolio
 - **Portfolio Website:** [Your Notion Portfolio — coming soon]
